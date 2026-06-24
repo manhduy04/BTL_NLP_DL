@@ -1,0 +1,55 @@
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Hugging Face
+transformers
+datasets
+tokenizers
+accelerate
+sentencepiece
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Evaluation
+evaluate
+jiwer
+rouge-score
+
+# Visualization
+matplotlib
+seaborn
+
+# Experiment Tracking
+wandb
+
+# ONNX
+onnx
+onnxruntime
+optimum
+
+# Demo
+streamlit
+
+# Utilities
+tqdm
+psutil
+
+# Vietnamese NLP
+underthesea
+
+# Spell Correction Baseline
+rapidfuzz
+nltk
+
+# Export & Logging
+pyyaml
+
+
+gradio
+sentence-transformers
+faiss-cpu
